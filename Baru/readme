@@ -1,0 +1,23 @@
+Analisis dan pertanyaan::
+
+1. Karena mempunyai dua nilai: 98 dan 85 → rata-rata 91.5, tertinggi dibanding mapel lain.
+2. Keduanya memiliki nilai minimum 75.
+3. Visualisasi seperti grafik batang dan boxplot membantu melihat pola data dengan lebih cepat.
+Dengan grafik, kita bisa langsung melihat:
+
+perbandingan rata-rata antar mapel
+
+mapel yang nilainya bervariasi
+
+nilai tertinggi dan terendah
+
+distribusi dan outlier
+
+Ini membuat data lebih mudah dipahami daripada hanya melihat angka.
+
+
+refleksi siswa:
+
+1. Saya belajar bahwa data bisa diolah untuk mencari informasi penting seperti rata-rata, nilai tertinggi, dan nilai terendah. Selain itu, visualisasi membuat data lebih mudah dibaca dan dipahami.
+2. Kesulitan yang saya alami adalah memahami kode Python seperti penggunaan groupby, cara memanggil kolom, dan mengatur grafik agar tampil dengan benar. Saya juga harus memastikan file CSV terbaca dan library seperti pandas dan matplotlib sudah terinstal.
+3. Ya, AI sangat membantu karena dapat menghitung statistik, membuat grafik, menjelaskan hasil, dan memperbaiki kode ketika terjadi error. Ini membuat proses analisis data lebih cepat dan mudah dipahami.
